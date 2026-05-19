@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remix Route Architecture"
+  short_description: "Structure Remix and React Router routes."
+  default_prompt: "Use this skill to implement or refactor Remix/React Router routes with thin loaders/actions, service-based business logic, clear page titles, and reusable component composition."

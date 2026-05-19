@@ -1,0 +1,4 @@
+interface:
+  display_name: "ORM Schema Discipline"
+  short_description: "Document and govern ORM schemas."
+  default_prompt: "Use this skill when creating or changing ORM models, tables, or columns. Enforce schema documentation, KISS modeling, explicit user approval before structural changes, and performance-oriented type/ID choices."

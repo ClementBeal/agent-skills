@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unit Test Outcome First"
+  short_description: "Write black-box unit tests focused on outputs."
+  default_prompt: "Use this skill when writing or reviewing unit tests. Prefer simple, short black-box tests that assert observable outputs and behavior, and avoid tests coupled to internal implementation details such as call order or private helper usage."

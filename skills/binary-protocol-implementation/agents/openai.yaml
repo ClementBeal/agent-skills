@@ -1,0 +1,3 @@
+interface:
+  display_name: "Binary Protocol Implementation"
+  short_description: "Implement binary protocols safely."

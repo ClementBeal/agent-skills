@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Architecture Roast"
+  short_description: "Roast architecture and project structure honestly."
+  default_prompt: "Use this skill to quickly scan a codebase, ask missing context questions (security, persistence, DB, audit, maintenance, scalability), and deliver a frank architecture critique focused on maintainability and extensibility with concrete corrective actions."
